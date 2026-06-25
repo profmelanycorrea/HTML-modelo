@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<head>
+    <!--Formularios(datos a recopilar del usuario) -->
+    <title>Formularios</title>
+</head>
+
+<body>
+    <form>
+        <input type="text" required name="Nombre" placeholder="Ingrese Nombre" minlength="3">
+        <input type="text" required name="Apellido" placeholder="Ingrese Apellido"> <br>
+        <input type="color" ><br>
+        <input type="email" required value="email"><br>
+        <input type="password" required placeholder="Contraseña"><br>
+        <input type="checkbox"><br>
+        <input type="radio">
+        <input type="radio"><br>
+        <input type="file"><br>
+        <input type="date" required><br>
+        <textarea rows="10" cols="30" name="comment" placeholder="Agregue su comentario"></textarea><br>
+        <input type="submit" value="Enviar form"><br>
+
+    </form>
+<br>
+    <!--input: ingresa datos-->
+    <!--type: define el tipo de dato a ingresar-->
+    <!--text: ingresa texto -->
+    <!--color: ingresa color-->
+    <!-- email: lee formato mail, es obligatorio @ -->
+    <!--password: ingresa contraseña, con puntitos cifrados-->
+    <!--checkbox_ caja de eleccion, Ej:"Aceptas terminos y condiciones"-->
+    <!--radio: para sellecionar una de varias opciones, siempre deben haber varios radio-->
+    <!--file: seleccionar archivo-->
+    <!--date: selecciona fecha -->
+    <!-- textarea: casillero de comentario -->
+    <!--Submit: enviar form-->
+    <!--Value: propiedad para cambiar nombre de "submit" -->
+    <!--required: es obligatorio rellenar ese campo antes de enviar el form -->
+    <!--name: le ponemos nombre al input, info para el programador, no es visible para el usuario-->
+    <!-- placeholder: muestra en la pagina el nombre del input-->
+    <!-- minLength=3 : exige 3 caracteres minimos para ingresar el nombre o el apellido-->
+    <!-- maxLength=15 : exige 15 caracteres maximos para ingresar el nombre o el apellido-->
+
+    <input list="tipo">
+        <datalist id="tipo">
+            <option value="Ñoqui de papa" />
+            <option value="Ñoqui de semola" />
+            <option value="Ñoqui de remolacha" />
+        </datalist><br>
+<!--datalist: se usa para almacenar una lista de <option>-->
+
+
+    <select name="Salsa-opcion">
+        <option value="Pesto">Pesto</option>
+        <option value="Bolognesa">Bolognesa</option>
+        <option value="Salsa Blanca">Salsa Blanca</option>
+    </select><br>
+<!--<select> permite crear listas desplegables usando uno o mas "option"-->
+
+<br> 
+    <a href= "index.html">¿Por què los Ñoquis son la mejor comida del mundo?</a><br>
+    <a href= "Enlaces.html">Sobre Mi</a><br>
+
+</body>
+</html>
